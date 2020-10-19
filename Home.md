@@ -11,4 +11,4 @@
 * O sensor de temperatura DHT11 possui sinal digital de saída.
 
 ## Funcionalidades (Functions): 
-** A funcionalidade consiste em receber dados de um sensor de entrada do embarcado neste caso um DHT11 e postar estes dados em um banco dados que será acessado através de uma aplicação web para demonstrar estes valores.
+* A funcionalidade consiste em receber dados de um sensor de entrada do embarcado neste caso um DHT11 e postar estes dados em um banco dados que será acessado através de uma aplicação web para demonstrar estes valores.
