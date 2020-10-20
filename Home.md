@@ -15,4 +15,8 @@
 * URL com os dados do sensor desejado, cujo formato de exibição foi definido
 
 ## Funcionalidades (Functions): 
-* A funcionalidade consiste em receber dados de um sensor de entrada do embarcado neste caso um DHT11 e postar estes dados em um banco dados que será acessado através de uma aplicação web para demonstrar estes valores.
+* Aplicação em Nuvem deverá receber o JSON de configuração do embarcado e criar as respectivas entradas no Banco de Dados. No JSON de configuração do embarcado se terá a forma de exibição.
+* Empregar UUID para identificar os embarcados
+* A comunicação entre embarcado e Aplicação em Nuvem será por MQTT
+* A Aplicação em Nuvem irá gerar uma URL aonde os valores publicados poderão ser lidos
+
